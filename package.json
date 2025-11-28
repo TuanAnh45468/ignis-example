@@ -1,0 +1,29 @@
+{
+  "name": "my-app",
+  "version": "1.0.0",
+  "description": "Hono starter app",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "dev": "bun run --hot src/index.ts",
+    "start": "bun run src/index.ts",
+    "build": "tsc -p tsconfig.json && tsc-alias -p tsconfig.json",
+    "server:dev": "NODE_ENV=development bun .",
+    "rebuild": "bun run clean && bun run build",
+    "clean": "sh ./scripts/clean.sh",
+    "preserver:dev": "bun run rebuild"
+  },
+  "dependencies": {
+    "@vez/ignis": "file:///home/tuananh/WebstormProjects/ignis",
+    "hono": "^4.10.7"
+  },
+  "devDependencies": {
+    "@minimaltech/eslint-node": "^0.2.1",
+    "@types/bun": "^1.3.3",
+    "eslint": "^9.39.1",
+    "prettier": "^3.7.0",
+    "tsc-alias": "^1.8.16",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.9.3"
+  }
+}
